@@ -5,14 +5,14 @@
     margin-top: 1.5rem;
     padding-top:0.7rem;
     padding-left:0.7rem;
+    color: rgb(245, 243, 243);
     border: 0.1rem solid rgb(168, 162, 241) ;
-    border-left: 0.6rem solid rgb(43, 226, 186)  ;
-    background-color: rgb(249, 249, 249) !important;
+    background-color: rgb(249, 249, 249);
 }
 .itemName{
     font-size: 1.1rem;
     font-weight: 500;
-    color:rgb(15, 15, 15);
+    color:rgb(248, 244, 244);
 }
 .itemCount{
     margin-left: 1.5rem;
