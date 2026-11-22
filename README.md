@@ -39,17 +39,20 @@ Doctor :
 
 
 Patient:
+<img width="1900" height="641" alt="image" src="https://github.com/user-attachments/assets/3141c46f-3689-458a-9319-077b12c81f55" />
 
-<img width="1901" height="457" alt="image" src="https://github.com/user-attachments/assets/ddc6d746-b7ce-4176-b24a-7f53cbb4c527" />
+<img width="1892" height="860" alt="image" src="https://github.com/user-attachments/assets/c2293a84-9c7a-4bd1-b355-4d194161cbea" />
 
 
-<img width="1905" height="587" alt="image" src="https://github.com/user-attachments/assets/a8f640ff-61c6-482b-8f36-a92ef7d348fc" />
 
 Appointment:
 
-<img width="1587" height="467" alt="image" src="https://github.com/user-attachments/assets/08d8093f-3e2a-467b-a465-6030e73d8650" />
+<img width="1900" height="557" alt="image" src="https://github.com/user-attachments/assets/1fb3ec13-7034-4aa6-83ea-40f27948917b" />
 
-<img width="1763" height="867" alt="image" src="https://github.com/user-attachments/assets/c16e7a5a-07f3-405c-9d71-2b956dd97fe7" />
+<img width="1377" height="882" alt="image" src="https://github.com/user-attachments/assets/e4609aca-86c2-4d8a-9697-ab7f970deadf" />
+
+
+
 
 
 
