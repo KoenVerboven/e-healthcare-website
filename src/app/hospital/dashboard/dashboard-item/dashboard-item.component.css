@@ -6,7 +6,7 @@
     padding-top:0.7rem;
     padding-left:0.7rem;
     color: rgb(245, 243, 243);
-    border: 0.1rem solid rgb(168, 162, 241) ;
+    border: 0.12rem solid rgb(2, 1, 1) ;
     background-color: rgb(249, 249, 249);
 }
 .itemName{
@@ -19,5 +19,4 @@
 }
 .dashboarditemStyle:hover{
     cursor: pointer;
-    border-left: 0.5rem solid rgb(6, 82, 65)  ;
 }

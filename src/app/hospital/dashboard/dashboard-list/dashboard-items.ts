@@ -8,7 +8,7 @@ import {DashboardItem} from '../models/dashboardItem.model'
       color:'#eb4040ff',
       columnNumber: 1,
       url:'/patients',
-      icon:'bi bi-person-vcard',
+      icon:'bi bi-person',
       visible:true
     },
     {
@@ -18,7 +18,7 @@ import {DashboardItem} from '../models/dashboardItem.model'
       itemCount:0,
       color:'#b235ecff',
       url:'/doctors',
-      icon:'bi bi-person-vcard',
+      icon:'bi bi-person',
       visible:true
     },
     {
@@ -27,28 +27,48 @@ import {DashboardItem} from '../models/dashboardItem.model'
       columnNumber: 3,
       itemCount:0,
       color:'rgb(53, 126, 236)',
-      url:'/free-beds',
+      url:'/',
       icon:'bi bi-bed',
       visible:true
     },
     {
-      id:1,
+      id:4,
       itemName:'Free IC Beds',
       columnNumber: 1,
       itemCount:0,
-      color:'rgb(9, 42, 92)',
-      url:'/free-beds',
+      color:'rgb(25, 63, 121)',
+      url:'/',
       icon:'bi bi-clipboard2-pulse',
       visible:true
     },
-     {
-      id:1,
+    {
+      id:5,
       itemName:'Nurses',
       columnNumber: 2,
       itemCount:0,
-      color:'rgb(114, 130, 155)',
-      url:'/free-beds',
-      icon:'bi bi-bed',
+      color:'rgb(49, 129, 76)',
+      url:'/',
+      icon:'bi bi-person',
       visible:true
-    }
+    },
+    {
+      id:6,
+      itemName:'Emergency Cases',
+      columnNumber: 3,
+      itemCount:0,
+      color:'rgb(118, 15, 128)',
+      url:'/',
+      icon:'bi bi-person',
+      visible:true
+    },
+    {
+      id:7,
+      itemName:'Appointments',
+      columnNumber: 1,
+      itemCount:0,
+      color:'rgb(128, 15, 71)',
+      url:'/',
+      icon:'bi bi-calendar2-check',
+      visible:true
+    },
 ]
