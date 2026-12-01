@@ -1,44 +1,17 @@
 <div class="sidebar" >
     <div class="content">
-        <div class="link">
-          <div class="content" [routerLink]="['dashboard']" [routerLinkActive]="'active'">
-            <div class="icon"  data-placement="right" title="Hospitals">
-              <i class="bi bi-graph-up"></i>
+         @for(item of items; track item.id){
+          @if(item.visible==true)
+          {
+            <div class="link">
+              <div class="content" [routerLink]="[item.routerLink]" [routerLinkActive]="'active'">
+                <div class="icon"  data-placement="right" title="{{item.title}}">
+                  <i class="{{item.icon}}"></i>
+                </div>
+                <div class="title">{{item.title}}</div>
+              </div>
             </div>
-            <div class="title">Dashboard</div>
-          </div>
-        </div>
-        <div class="link">
-          <div class="content" [routerLink]="['hospitals']" [routerLinkActive]="'active'">
-            <div class="icon"  data-placement="right" title="Hospitals">
-              <i class="bi bi-hospital"></i>
-            </div>
-            <div class="title">Hospitals</div>
-          </div>
-        </div>
-        <div class="link">
-          <div class="content" [routerLink]="['doctors']" [routerLinkActive]="'active'">
-            <div class="icon"  data-placement="right" title="Doctors">
-              <i class="bi bi-person"></i>
-            </div>
-            <div class="title">Doctors</div>
-          </div>
-        </div>
-        <div class="link">
-          <div class="content" [routerLink]="['patients']" [routerLinkActive]="'active'">
-            <div class="icon"  data-placement="right" title="Patients">
-              <i class="bi bi-person"></i>
-            </div>
-            <div class="title">Patients</div>
-          </div>
-        </div>
-        <div class="link">
-          <div class="content" [routerLink]="['appointments']" [routerLinkActive]="'active'">
-            <div class="icon"  data-placement="right" title="Appointments">
-              <i class="bi bi-calendar2-check"></i>
-            </div>
-            <div class="title">Appointments</div>
-          </div>
-        </div>
+          }
+        }
     </div>
   </div>
