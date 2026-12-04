@@ -1,17 +1,26 @@
 <div class="sidebar" >
     <div class="content">
-         @for(item of items; track item.id){
-          @if(item.visible==true)
+         @for(sidebarCategoryItems of sidebarCategoryItems; track sidebarCategoryItems.id){
+          @if(sidebarCategoryItems.visible==true)
           {
-            <div class="link">
-              <div class="content" [routerLink]="[item.routerLink]" [routerLinkActive]="'active'">
-                <div class="icon"  data-placement="right" title="{{item.title}}">
-                  <i class="{{item.icon}}"></i>
-                </div>
-                <div class="title">{{item.title}}</div>
-              </div>
-            </div>
+            <div class="title"><b>{{sidebarCategoryItems.title}}</b></div>
+             @for(item of sidebarCategoryItems.children; track item.id){
+                @if(item.visible==true)
+                {
+                  <div class="link">
+                    <div class="content" [routerLink]="[item.routerLink]" [routerLinkActive]="'active'">
+                      <div class="icon"  data-placement="right" title="{{item.title}}">
+                        <i class="{{item.icon}}"></i>
+                      </div>
+                      <div class="title">{{item.title}}</div>
+                    </div>
+                  </div>
           }
         }
+
+         }
+        }
+
     </div>
+
   </div>

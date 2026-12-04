@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import {RouterModule} from '@angular/router';
-import {sidebarItems} from './sidebar-items';   
+import {sidebarCategoryItems, sidebarItems} from './sidebar-items';   
 
 @Component({
   selector: 'app-sidebar',
@@ -11,5 +11,5 @@ import {sidebarItems} from './sidebar-items';
   styleUrl: './sidebar.component.css'
 })
 export class SidebarComponent {
-  items = sidebarItems;
+  sidebarCategoryItems = sidebarCategoryItems;
 }
