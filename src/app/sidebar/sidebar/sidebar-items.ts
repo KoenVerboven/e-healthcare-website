@@ -80,7 +80,7 @@ export const  sidebarCategoryItems: SidebarCategoryItem[] = [
           id:4,
           title :'PatientRooms',
           itemCount:0,
-          routerLink:'patient-rooms',
+          routerLink:'patientrooms',
           icon:'bi bi-hospital',
           visible:true
        },
