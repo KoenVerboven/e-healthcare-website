@@ -3,24 +3,36 @@
          @for(sidebarCategoryItems of sidebarCategoryItems; track sidebarCategoryItems.id){
           @if(sidebarCategoryItems.visible==true)
           {
-            <div class="title"><b>{{sidebarCategoryItems.title}}</b></div>
-             @for(item of sidebarCategoryItems.children; track item.id){
-                @if(item.visible==true)
-                {
-                  <div class="link">
-                    <div class="content" [routerLink]="[item.routerLink]" [routerLinkActive]="'active'">
-                      <div class="icon"  data-placement="right" title="{{item.title}}">
-                        <i class="{{item.icon}}"></i>
+            <div class="link" style="margin-left: 3px;" (click)="toggleSidebarCategory(sidebarCategoryItems.title)">
+              <table>
+                <tr>
+                  <td class="title"><b>{{sidebarCategoryItems.title}}</b></td>
+                  <td class="icon"  data-placement="right" title="{{sidebarCategoryItems.title}}">
+                    <i class="{{categoryItemIcon}}"></i>
+                  </td>
+                </tr>
+              </table>
+            </div>
+             
+              @if (isExpanded(sidebarCategoryItems.title)) {
+                <div class="subLinks" style="margin-left: 10px;">
+                  @for(item of sidebarCategoryItems.children; track item.id){
+                    @if(item.visible==true)
+                    {
+                      <div class="link">
+                        <div class="content" [routerLink]="[item.routerLink]" [routerLinkActive]="'active'">
+                          <div class="icon"  data-placement="right" title="{{item.title}}">
+                            <i class="{{item.icon}}"></i>
+                          </div>
+                          <div class="title">{{item.title}}</div>
+                        </div>
                       </div>
-                      <div class="title">{{item.title}}</div>
-                    </div>
-                  </div>
-          }
-        }
+                    }
+                  }
+                </div>
+              }
 
          }
         }
-
     </div>
-
   </div>
