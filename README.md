@@ -25,8 +25,7 @@
 
 Dashboard:
 
-<img width="1862" height="787" alt="image" src="https://github.com/user-attachments/assets/4b9073c5-4988-43b8-92f8-3f0e30e1807d" />
-
+<img width="1837" height="817" alt="image" src="https://github.com/user-attachments/assets/58f7d734-9dae-48d1-80c5-81ede8fd2597" />
 
 
 Doctor :
