@@ -1,8 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import {RouterModule} from '@angular/router';
-import {sidebarCategoryItems, sidebarItems} from './sidebar-items';   
-import { SidebarCategoryItem } from '../models/SidebarCategoryItem.models';
+import {sidebarCategoryItems} from './sidebar-items';   
 
 @Component({
   selector: 'app-sidebar',

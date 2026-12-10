@@ -1,3 +1,9 @@
+.categorylink {
+    background-color: #a3cce7;
+    cursor: pointer;
+    transition: 0.5s;
+    border-bottom: 2px solid rgb(201, 247, 237);
+}
 .sidebar {
     position: fixed;
     left: 0;

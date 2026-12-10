@@ -3,7 +3,7 @@
          @for(sidebarCategoryItems of sidebarCategoryItems; track sidebarCategoryItems.id){
           @if(sidebarCategoryItems.visible==true)
           {
-            <div class="link" style="margin-left: 3px;" (click)="toggleSidebarCategory(sidebarCategoryItems.title)">
+            <div class="link categorylink" style="margin-left: 3px; "  (click)="toggleSidebarCategory(sidebarCategoryItems.title)">
               <table>
                 <tr>
                   <td class="title"><b>{{sidebarCategoryItems.title}}</b></td>
