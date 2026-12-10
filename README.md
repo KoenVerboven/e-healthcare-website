@@ -34,7 +34,8 @@ Doctor :
 
 <img width="1897" height="626" alt="image" src="https://github.com/user-attachments/assets/812aef7f-2b23-48e9-b027-79d2fecc877f" />
 
-<img width="1902" height="751" alt="image" src="https://github.com/user-attachments/assets/2cca44b2-47df-4a67-bb0d-5d56c6d6ef6f" />
+<img width="1902" height="561" alt="image" src="https://github.com/user-attachments/assets/52a9c889-6ba9-49ae-ace9-9739a5bf1b70" />
+
 
 
 
