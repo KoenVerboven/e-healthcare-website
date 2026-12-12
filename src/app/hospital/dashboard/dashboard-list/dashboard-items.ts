@@ -46,7 +46,7 @@ import {DashboardItem} from '../models/dashboardItem.model'
       itemName:'Nurses',
       columnNumber: 2,
       itemCount:0,
-      color:'rgb(49, 129, 76)',
+      color:'rgb(86, 201, 124)',
       url:'/',
       icon:'bi bi-person',
       visible:true
@@ -56,7 +56,7 @@ import {DashboardItem} from '../models/dashboardItem.model'
       itemName:'Emergency Cases',
       columnNumber: 3,
       itemCount:0,
-      color:'rgb(118, 15, 128)',
+      color:'rgb(61, 147, 204)',
       url:'/',
       icon:'bi bi-person',
       visible:true
@@ -66,7 +66,7 @@ import {DashboardItem} from '../models/dashboardItem.model'
       itemName:'Appointments',
       columnNumber: 1,
       itemCount:0,
-      color:'rgb(128, 15, 71)',
+      color:'rgb(224, 51, 138)',
       url:'/',
       icon:'bi bi-calendar2-check',
       visible:true

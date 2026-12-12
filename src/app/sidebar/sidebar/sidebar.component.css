@@ -38,10 +38,10 @@
           &:hover {
             background:rgb(253, 253, 253);
             .title {
-              color: rgb(124, 172, 69);
+              color: rgb(172, 69, 83);
             }
             .icon {
-              color: rgb(124, 172, 69);
+              color: rgb(172, 69, 83);
             }
             svg {
               fill: rgb(124, 172, 69);
@@ -51,12 +51,12 @@
            &.active {
             background:  rgb(252, 252, 252);
             .title {
-              color: rgb(87, 151, 197);
+              color: rgb(240, 62, 62);
             }
             .icon {
-              color: rgb(87, 151, 197);
+              color:rgb(240, 62, 62);
             }
-            border-left: 4px solid rgb(81, 169, 209);
+            border-left: 4px solid rgb(240, 62, 62);
           }
            
         }

@@ -95,7 +95,7 @@ onSubmit() {
 
  updateClick() {
    this.action = "update";
-   this.pageTitle = "Update student";
+   this.pageTitle = "Update doctor";
    this.disableControls = false;
  }
 
