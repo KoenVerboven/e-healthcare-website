@@ -25,13 +25,14 @@
 
 Dashboard:
 
-<img width="1841" height="756" alt="image" src="https://github.com/user-attachments/assets/10ea5494-b3f5-4930-b2dc-88689f460d34" />
+<img width="1816" height="742" alt="image" src="https://github.com/user-attachments/assets/4c304863-5455-48f7-a22c-47e823fc7754" />
 
 
 
 Doctor :
 
-<img width="1901" height="672" alt="image" src="https://github.com/user-attachments/assets/531098fe-65ec-40ce-99bd-cdbd4258586a" />
+<img width="1911" height="467" alt="image" src="https://github.com/user-attachments/assets/2f7b1bca-581d-4539-9996-0f1245541c37" />
+
 
 <img width="1897" height="626" alt="image" src="https://github.com/user-attachments/assets/812aef7f-2b23-48e9-b027-79d2fecc877f" />
 
