@@ -25,14 +25,12 @@
 
 Dashboard:
 
-<img width="1907" height="731" alt="image" src="https://github.com/user-attachments/assets/5a70160c-1e94-4f2d-b0cb-4d918e4f1ae0" />
-
-
+<img width="1896" height="737" alt="image" src="https://github.com/user-attachments/assets/2b125ec1-9372-49e5-b8f4-432a441da981" />
 
 
 Doctor :
 
-<img width="1910" height="651" alt="image" src="https://github.com/user-attachments/assets/9faa52d9-2dc4-4523-a3d4-069cd243ba09" />
+<img width="1912" height="551" alt="image" src="https://github.com/user-attachments/assets/200e7726-2444-41f3-88b3-2480ccbc3db5" />
 
 <img width="1897" height="626" alt="image" src="https://github.com/user-attachments/assets/812aef7f-2b23-48e9-b027-79d2fecc877f" />
 
@@ -43,17 +41,14 @@ Doctor :
 
 Patient:
 
-<img width="1917" height="657" alt="image" src="https://github.com/user-attachments/assets/5edd7552-6268-4652-825d-ff7cab1cbe37" />
-
+<img width="1890" height="515" alt="image" src="https://github.com/user-attachments/assets/382e3243-ba85-44fc-aef2-827af74bbb93" />
 
 <img width="1907" height="692" alt="image" src="https://github.com/user-attachments/assets/5a02a735-ab1e-409a-978c-e3d1dc689f37" />
 
 
 
 Appointment:
-
-<img width="1905" height="652" alt="image" src="https://github.com/user-attachments/assets/ee029e7c-ca54-4cba-aad9-8804f074624b" />
-
+<img width="1902" height="470" alt="image" src="https://github.com/user-attachments/assets/ce1af6d6-2ac5-4d42-aa19-d5a0dd17707c" />
 
 
 <img width="1397" height="856" alt="image" src="https://github.com/user-attachments/assets/c8b890c0-b65e-4724-94d9-6c59500626f1" />
