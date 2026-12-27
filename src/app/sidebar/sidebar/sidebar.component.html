@@ -1,4 +1,7 @@
-<div class="sidebar" >
+
+  @if(dashboardVisible)
+  {
+    <div class="sidebar" >
     <div class="content">
          @for(sidebarCategoryItems of sidebarCategoryItems; track sidebarCategoryItems.id){
           @if(sidebarCategoryItems.visible==true)
@@ -31,8 +34,11 @@
                   }
                 </div>
               }
-
          }
         }
     </div>
   </div>
+
+  }
+
+

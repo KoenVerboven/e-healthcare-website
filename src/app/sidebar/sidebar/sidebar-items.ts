@@ -1,4 +1,4 @@
-import { SidebarCategoryItem } from '../models/SidebarCategoryItem.models';
+import { SidebarCategoryItem } from '../models/SidebarCategoryItem.model';
 
 export const  sidebarCategoryItems: SidebarCategoryItem[] = [
     {

@@ -1,14 +1,53 @@
-import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, OnInit } from '@angular/core';
+import { Router, RouterModule,RouterOutlet } from '@angular/router';
 import { SidebarComponent } from './sidebar/sidebar/sidebar.component';
+import { CommonModule } from '@angular/common';
+import { AuthService } from './user/services/auth.service';
+import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, SidebarComponent],
+  imports: [RouterOutlet, RouterModule, SidebarComponent,CommonModule],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
-export class AppComponent {
+export class AppComponent  implements OnInit{
   title = 'e-healthcare-website';
+  isAuthenticated = false;
+  loginPage = false;
+  private userSub!: Subscription;
+  public userName: string = '';
+  public userRole:string = '';
+  sidebarVisible:boolean= false;
+  public mySchoolName = 'Free univerity';
+  sidebarExpanded = true;
+  /* 
+  responseData:AuthResponseData={
+    id:'',
+    userName: '',
+    name: '',
+    email: '',
+    role:'',
+    token:''
+  }
+  */
+
+   constructor(private authService: AuthService, private router: Router){}
+
+  ngOnInit(){
+    //this.sidebarVisible = true;//uitvinken
+    this.userSub = this.authService.user.subscribe(user => {
+      this.isAuthenticated = !!user;
+      if(this.isAuthenticated)
+      {
+        this.userName = user.name;
+        this.userRole = user.role;
+        this.sidebarVisible = true;
+      }
+      console.log(!user);
+      console.log(!!user);
+    });
+}
+
 }

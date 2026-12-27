@@ -11,12 +11,10 @@ import {sidebarCategoryItems} from './sidebar-items';
   styleUrl: './sidebar.component.css'
 })
 export class SidebarComponent {
+  dashboardVisible: boolean = true;
   sidebarCategoryItems = sidebarCategoryItems;
   categoryItemIcon = "bi bi-chevron-right";
-
-
-
- expandedItems = signal<Set<string>>(new Set());
+  expandedItems = signal<Set<string>>(new Set());
 
  toggleSidebarCategory(label: string) {
     this.expandedItems.update(current => {
