@@ -1,3 +1,6 @@
+ #header{
+    height: 50px;background-color: rgb(135, 164, 180);color:white;
+  }
 .content{
-    padding-left: 200px;padding-right: 15px;background-color: #d8f5f3;min-height: 110vh;
+    padding-left: 200px;padding-right: 15px;background-color: #e0e4e4;min-height: 110vh;
 }

@@ -4,7 +4,7 @@ import { SidebarComponent } from './sidebar/sidebar/sidebar.component';
 import { CommonModule } from '@angular/common';
 import { AuthService } from './user/services/auth.service';
 import { Subscription } from 'rxjs';
-
+import { AuthResponseData } from './user/models/authResponseData.model';
 @Component({
   selector: 'app-root',
   standalone: true,
@@ -22,7 +22,6 @@ export class AppComponent  implements OnInit{
   sidebarVisible:boolean= false;
   public mySchoolName = 'Free univerity';
   sidebarExpanded = true;
-  /* 
   responseData:AuthResponseData={
     id:'',
     userName: '',
@@ -31,7 +30,7 @@ export class AppComponent  implements OnInit{
     role:'',
     token:''
   }
-  */
+
 
    constructor(private authService: AuthService, private router: Router){}
 
@@ -48,6 +47,22 @@ export class AppComponent  implements OnInit{
       console.log(!user);
       console.log(!!user);
     });
-}
+  }
+
+  ngOnDestroy(){
+    this.userSub.unsubscribe();
+  }
+
+  GoToLoginPage(): void {
+    this.loginPage = true;
+    this.router.navigate(['/login']) 
+  }
+    logout(){
+    this.loginPage = false;
+    this.authService.user.next(this.responseData);
+    this.isAuthenticated = false;
+    this.sidebarVisible = false;
+    this.router.navigate(['/login']);
+  }
 
 }

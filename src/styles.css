@@ -30,17 +30,16 @@ body {
   font-size: 20px;
   width: 100%;
   height: 32px;
-  border: 0px solid rgb(231, 229, 229);
+  border: 0px solid rgb(156, 153, 153);
   border-radius: 4px;
-   color:rgb(4, 0, 15);
-  background-color: rgb(255, 255, 255);
+  color:rgb(4, 0, 15);
 }
 .sectionTitle{
     margin-top: 10px;
     margin-bottom: 10px;
     font-size: 18px;
     background-color: #0f31f1;
-    color:white;
+    color:rgb(175, 173, 173);
     padding-left: 10px;
     padding-right: 10px;
     border-radius: 2px;

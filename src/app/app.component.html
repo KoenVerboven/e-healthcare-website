@@ -1,5 +1,19 @@
- <div id="header" style="color:rgb(244, 244, 245);background-color: #5d6ee7;font-size: 24px; padding-left: 10px;padding-top: 5px;padding-bottom: 1px;">
-  Health care
+ <div id="header">
+    <div style="float:left; padding-left: 10px;padding-top: 5px;padding-bottom: 1px;">
+         Health care
+    </div>
+       @if(!isAuthenticated && !loginPage)
+       {
+        <button class="btn btn-light" style="float:right;margin-right: 20px;margin-top: 5px" (click)="GoToLoginPage()"  type="button"  ><i class="bi bi-person-circle"></i> Login</button>
+       }
+       @if(isAuthenticated)
+       {
+        <div style="float:right;padding-right: 60px;padding-top: 5px;padding-bottom: 1px;">
+        Welcome {{userName}}
+        <button class="btn btn-light" type="button" (click)="logout()"  style="float:right;margin-left:40px;margin-right: 20px;margin-top: 5px" data-bs-toggle="modal" data-bs-target="#accountModal"><i class="bi bi-person-circle"></i> Logout</button>
+        </div>
+       
+       }
  </div>
   @if(sidebarVisible)
   {
